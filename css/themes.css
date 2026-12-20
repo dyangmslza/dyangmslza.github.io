@@ -1,0 +1,479 @@
+
+/* =========================================
+   DAYANG PORTFOLIO
+   THEME SYSTEM
+========================================= */
+
+
+/* ================= DARK THEME ================= */
+
+html[data-theme="dark"] {
+
+    color-scheme: dark;
+
+    --background: #111126;
+    --text: #F8F5FF;
+    --muted: #C8C2DA;
+
+    --purple: #B77BF2;
+    --blue: #69C8FF;
+    --gold: #FFC477;
+
+    --glass: rgba(255, 255, 255, 0.07);
+    --border: rgba(255, 255, 255, 0.15);
+
+    --gradient: linear-gradient(
+        120deg,
+        #B77BF2,
+        #D7A5FF,
+        #FFC477
+    );
+
+    --shadow: rgba(0, 0, 0, 0.25);
+}
+
+
+/* ================= LIGHT THEME ================= */
+
+html[data-theme="light"] {
+
+    color-scheme: light;
+
+    --background: #FFF5F8;
+    --text: #392B40;
+    --muted: #72536B;
+
+    --purple: #C22F70;
+    --blue: #8DBEE8;
+    --gold: #E8A8CE;
+
+    --glass: rgba(255, 255, 255, 0.65);
+    --border: rgba(151, 82, 126, 0.22);
+
+    --gradient: linear-gradient(
+        120deg,
+        #C22F70,
+        #A35BBF,
+        #8065B5
+    );
+
+    --shadow: rgba(175, 115, 155, 0.15);
+}
+
+
+/* ================= SMOOTH TRANSITION ================= */
+
+body,
+.navbar,
+.nav-links,
+.nav-links a,
+.hero-badge,
+.hero-tags span,
+.hero-description,
+.hero-intro,
+.logo span,
+.btn,
+.theme-toggle,
+.menu-toggle,
+.content-section {
+
+    transition:
+        background-color 0.5s ease,
+        color 0.5s ease,
+        border-color 0.5s ease,
+        box-shadow 0.5s ease,
+        transform 0.3s ease;
+}
+
+
+/* ================= THEME BUTTON ================= */
+
+.theme-toggle {
+    position: relative;
+    overflow: hidden;
+}
+
+.theme-toggle:hover {
+    transform: rotate(15deg);
+
+    box-shadow:
+        0 0 20px rgba(183, 123, 242, 0.3);
+}
+
+#themeIcon {
+    display: inline-block;
+    line-height: 1;
+    font-size: 1.25rem;
+}
+
+.theme-toggle.is-switching #themeIcon {
+    animation: themeIconSpin 0.5s ease;
+}
+
+@keyframes themeIconSpin {
+
+    from {
+        transform: rotate(-90deg) scale(0.5);
+        opacity: 0;
+    }
+
+    to {
+        transform: rotate(0) scale(1);
+        opacity: 1;
+    }
+}
+
+
+/* ================= LIGHT NAVIGATION ================= */
+
+html[data-theme="light"] .navbar {
+
+    background: rgba(255, 255, 255, 0.75);
+
+    box-shadow:
+        0 8px 32px rgba(175, 115, 155, 0.15);
+
+    border-color:
+        rgba(255, 255, 255, 0.95);
+}
+
+html[data-theme="light"] .theme-toggle {
+
+    background: rgba(247, 197, 220, 0.5);
+    color: #A92E68;
+}
+
+html[data-theme="light"] .hero-badge {
+
+    background: rgba(255, 255, 255, 0.6);
+    color: #8E4569;
+}
+
+
+/* ================= LIGHT BUTTONS ================= */
+
+html[data-theme="light"] .btn-primary {
+
+    background: #C22F70;
+    color: #FFFFFF;
+
+    box-shadow:
+        0 8px 25px rgba(194, 47, 112, 0.2);
+}
+
+html[data-theme="light"] .btn-primary:hover {
+
+    background: #A9235D;
+
+    box-shadow:
+        0 10px 30px rgba(194, 47, 112, 0.3);
+}
+
+html[data-theme="light"] .btn-secondary {
+
+    background: rgba(255, 255, 255, 0.7);
+    color: #392B40;
+}
+
+
+/* ================= DREAMY BACKGROUND ================= */
+
+html[data-theme="light"] .hero {
+
+    background: linear-gradient(
+        135deg,
+        #FFF5F8 0%,
+        #F5E8FF 45%,
+        #E6F1FF 100%
+    );
+}
+
+html[data-theme="light"] .glow-purple {
+    background: #D9C9F5;
+    opacity: 0.65;
+}
+
+html[data-theme="light"] .glow-blue {
+    background: #B9DDF5;
+    opacity: 0.6;
+}
+
+html[data-theme="light"] .glow-gold {
+    background: #F7C5DC;
+    opacity: 0.7;
+}
+
+.glow {
+    transition:
+        background-color 0.6s ease,
+        opacity 0.6s ease;
+}
+
+
+/* ================= LIGHT PORTAL ================= */
+
+html[data-theme="light"] .portal {
+
+    border-color: #FFF4FD;
+
+    box-shadow:
+        0 0 25px #E6B2DB,
+        0 0 60px #D9C9F5,
+        inset 0 0 25px #FFFFFF;
+
+    animation: dreamyPortal 5s ease-in-out infinite;
+}
+
+@keyframes dreamyPortal {
+
+    0%, 100% {
+
+        box-shadow:
+            0 0 25px #E6B2DB,
+            0 0 60px #D9C9F5,
+            inset 0 0 25px #FFFFFF;
+    }
+
+    50% {
+
+        box-shadow:
+            0 0 35px #F7C5DC,
+            0 0 80px #B9DDF5,
+            inset 0 0 35px #FFFFFF;
+    }
+}
+
+
+/* ================= LIGHT 3D CUBE ================= */
+
+html[data-theme="light"] .face {
+
+    border-color:
+        rgba(255, 255, 255, 0.95);
+
+    background: linear-gradient(
+        135deg,
+        rgba(247, 197, 220, 0.7),
+        rgba(217, 201, 245, 0.7),
+        rgba(185, 221, 245, 0.6)
+    );
+
+    box-shadow:
+        inset 0 0 25px rgba(255, 255, 255, 0.6),
+        0 0 15px rgba(217, 201, 245, 0.6);
+}
+
+
+/* ================= LIGHT FLOATING ORBS ================= */
+
+html[data-theme="light"] .orb {
+
+    background: radial-gradient(
+        circle at 30% 25%,
+        #FFFFFF,
+        #F7C5DC 45%,
+        #B49AE4
+    );
+
+    box-shadow:
+        0 0 25px rgba(232, 168, 206, 0.7);
+}
+
+
+/* ================= DREAMY ELEMENTS ================= */
+
+.dreamy-elements {
+
+    position: absolute;
+    inset: 0;
+
+    opacity: 0;
+    visibility: hidden;
+
+    pointer-events: none;
+
+    transition:
+        opacity 0.6s ease,
+        visibility 0.6s ease;
+}
+
+html[data-theme="light"] .dreamy-elements {
+
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* ================= FLOATING CLOUDS ================= */
+
+.cloud {
+
+    position: absolute;
+
+    width: 110px;
+    height: 35px;
+
+    background: rgba(255, 255, 255, 0.85);
+
+    border-radius: 100px;
+
+    box-shadow:
+        0 10px 25px rgba(184, 155, 210, 0.15);
+
+    animation: cloudFloat 7s ease-in-out infinite;
+}
+
+.cloud::before,
+.cloud::after {
+
+    content: "";
+
+    position: absolute;
+
+    background: inherit;
+    border-radius: 50%;
+}
+
+.cloud::before {
+
+    width: 48px;
+    height: 48px;
+
+    top: -22px;
+    left: 15px;
+}
+
+.cloud::after {
+
+    width: 60px;
+    height: 60px;
+
+    top: -30px;
+    right: 12px;
+}
+
+.cloud-one {
+    top: 15%;
+    left: 0;
+}
+
+.cloud-two {
+    bottom: 15%;
+    right: 0;
+
+    animation-delay: -2s;
+}
+
+.cloud-three {
+    bottom: 5%;
+    left: 10%;
+
+    scale: 0.7;
+
+    animation-delay: -4s;
+}
+
+@keyframes cloudFloat {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-18px);
+    }
+}
+
+
+/* ================= SPARKLES ================= */
+
+.sparkle {
+
+    position: absolute;
+
+    color: #C48BCD;
+    font-size: 2rem;
+
+    animation: sparkleGlow 3s ease-in-out infinite;
+}
+
+.sparkle-one {
+    top: 8%;
+    right: 20%;
+}
+
+.sparkle-two {
+    top: 40%;
+    left: 8%;
+
+    animation-delay: -1s;
+}
+
+.sparkle-three {
+    bottom: 8%;
+    right: 30%;
+
+    animation-delay: -2s;
+}
+
+.sparkle-four {
+    top: 30%;
+    right: 5%;
+
+    animation-delay: -1.5s;
+}
+
+@keyframes sparkleGlow {
+
+    0%, 100% {
+        opacity: 0.5;
+        transform: scale(0.8);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}
+
+
+/* ================= FLOATING HEART ================= */
+
+.floating-heart {
+
+    position: absolute;
+
+    top: 5%;
+    left: 40%;
+
+    color: #EC4785;
+    font-size: 2.5rem;
+
+    animation: floating 4s ease-in-out infinite;
+}
+
+
+/* ================= LIGHT SECTIONS ================= */
+
+html[data-theme="light"] .content-section {
+
+    background: linear-gradient(
+        135deg,
+        #FFF5F8,
+        #FAF0FF
+    );
+}
+
+
+/* ================= REDUCED MOTION ================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+
+        animation: none !important;
+        transition: none !important;
+    }
+}

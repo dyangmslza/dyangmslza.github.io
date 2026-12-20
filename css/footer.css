@@ -1,0 +1,21 @@
+/* Shared footer: uses the original theme tokens. */
+.portfolio-footer { position:relative; background:var(--background); color:var(--text); border-top:1px solid var(--border); padding:clamp(32px,5vw,64px) clamp(20px,5vw,64px) 0; }
+.footer-inner {max-width:1200px;margin-inline:auto;}
+.footer-grid {display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr) minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);padding-bottom:32px;}
+.portfolio-footer h2 {font-size:1.05rem;line-height:1.4;margin:0 0 16px;font-weight:600;color:var(--text);}
+.portfolio-footer p,.portfolio-footer li {font-size:.9rem;line-height:1.65;color:var(--muted);overflow-wrap:anywhere;}
+.portfolio-footer p {margin-bottom:8px;}
+.portfolio-footer ul {list-style:none;padding:0;margin:0;display:grid;gap:10px;}
+.footer-university-logo {display:block;width:100px;height:auto;margin:0 0 16px;border-radius:8px;}
+.footer-identity h2 {margin-bottom:6px;}
+.portfolio-footer .footer-tagline {color:var(--purple);font-weight:500;}
+.portfolio-footer a {color:var(--muted);transition:color .2s ease;}
+.portfolio-footer a:hover,.portfolio-footer a:focus-visible {color:var(--purple);text-decoration:underline;text-underline-offset:4px;}
+.footer-pending {font-size:.72rem;display:inline-block;color:var(--muted);border:1px solid var(--border);border-radius:4px;padding:0 5px;margin-left:3px;}
+.footer-copyright {border-top:1px solid var(--border);padding:20px 0;text-align:center;color:var(--muted);font-size:.82rem;line-height:1.6;}
+.footer-social {border-top:1px solid var(--border);display:flex;flex-wrap:wrap;justify-content:center;gap:16px 32px;padding:20px 0;}
+.footer-social-item {display:inline-flex;align-items:center;gap:8px;color:var(--muted);font-size:.8rem;font-weight:500;}
+.footer-social-item svg {width:20px;height:20px;flex:none;}
+@media(max-width:900px){.footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:540px){.footer-grid{grid-template-columns:minmax(0,1fr);gap:24px;}.footer-social{justify-content:flex-start;gap:12px 20px;}}
+@media(prefers-reduced-motion:reduce){.portfolio-footer a{transition:none;}}

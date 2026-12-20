@@ -1,0 +1,26 @@
+/* STEP 8.6: shared ambient world, outside Home only */
+.content-world { position: relative; isolation: isolate; }
+.ambient-scene { position: sticky; top: 0; height: 100vh; height: 100svh; margin-bottom: -100vh; margin-bottom: -100svh; overflow: hidden; pointer-events: none; z-index: -1; }
+.ambient-layer { position: absolute; inset: 0; background-position: center; background-size: cover; transition: opacity .8s ease; }
+.ambient-dark { background-image: linear-gradient(rgba(17,17,38,.54),rgba(17,17,38,.68)),url('../assets/images/backgrounds/content-dark.webp'); }
+.ambient-light { background-image: linear-gradient(rgba(255,245,248,.28),rgba(255,245,248,.38)),url('../assets/images/backgrounds/content-light.webp'); opacity: 0; }
+html[data-theme="light"] .ambient-light { opacity: 1; }
+html[data-theme="light"] .ambient-dark { opacity: 0; }
+.content-world .content-section,
+html[data-theme="light"] .content-world .content-section { background: transparent; }
+.content-world .glass-card { background: rgba(22,20,43,.82); }
+html[data-theme="light"] .content-world .glass-card { background: rgba(255,250,253,.86); }
+.ambient-particle { position: absolute; left: var(--x); top: var(--y); width: var(--size); height: var(--size); }
+.ambient-star { border-radius: 50%; background: #f5e5ff; box-shadow: 0 0 8px 2px #c69bff; animation: ambient-twinkle var(--duration) ease-in-out infinite; animation-delay: var(--delay); }
+.ambient-petal { top: -25px; width: var(--size); height: calc(var(--size)*.7); border-radius: 75% 15% 75% 35%; background: linear-gradient(135deg,#fff0f5,#df83ad); animation: ambient-fall var(--duration) linear infinite; animation-delay: var(--delay); }
+@keyframes ambient-twinkle { 0%,100% { opacity:.15; transform:scale(.65); } 50% { opacity:.95; transform:scale(1.2); } }
+@keyframes ambient-fall { 0% { transform:translate3d(0,0,0) rotate(0); opacity:0; } 10%,85% { opacity:.8; } 100% { transform:translate3d(var(--drift),110vh,0) rotate(300deg); opacity:0; } }
+@media(prefers-reduced-motion:reduce) { .ambient-particle { display:none; } .ambient-layer { transition:none; } }
+/* Preserve compact header requested in STEP 8.5 */
+.header { top:10px; }
+.header .navbar { width:100%; max-width:1200px; min-height:48px; padding:6px 20px; border-radius:28px; }
+.navbar .logo { font-size:20px; line-height:1.2; }
+.navbar .nav-links a { font-size:13px; line-height:1.4; }
+.navbar .theme-toggle { width:32px; height:32px; min-width:32px; min-height:32px; padding:0; flex-shrink:0; font-size:14px; }
+@media(min-width:1201px) { .navbar .nav-links { gap:clamp(10px,1.2vw,18px); } }
+@media(max-width:768px) { .header .navbar { padding:6px 14px; } .navbar .logo { font-size:18px; } .navbar .theme-toggle { width:36px; height:36px; } }

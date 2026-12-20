@@ -1,0 +1,1 @@
+17 user-supplied screenshot artefacts. Demo data confirmed. QR and selected identifiers masked. Web backend/database/hosting and completion unconfirmed. QA descriptions are proposed checks, not test results.

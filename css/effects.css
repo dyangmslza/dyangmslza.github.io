@@ -1,0 +1,9 @@
+/* STEP 7.2: image-aligned animated SVG overlays */
+.scene-fx { position:absolute; inset:0; pointer-events:none; background-size:cover; background-position:inherit; background-repeat:no-repeat; }
+.dark-world .scene-fx { background-image:url("../assets/images/effects/dark.svg"); }
+.light-world .scene-fx { background-image:url("../assets/images/effects/light.svg"); }
+.hero-background .world-layer { background-position:center right; }
+.hero-background .scene-fx { background-position:center right; }
+html[data-theme="dark"] .light-world .scene-fx, html[data-theme="light"] .dark-world .scene-fx { visibility:hidden; }
+@media(max-width:768px){ .hero-background .world-layer,.hero-background .scene-fx { background-position:65% center; } }
+@media(prefers-reduced-motion:reduce){ .scene-fx { display:none; } }

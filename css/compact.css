@@ -1,0 +1,117 @@
+/* Compact responsive refinement; existing theme tokens and backgrounds retained. */
+main .content-section {min-width:0; overflow-wrap:anywhere}
+main .content-section img {max-width:100%}
+#evidence.ev-compact-page .compact-intro{margin:6px 0 12px;font-size:.88rem;line-height:1.5;color:var(--ev-muted)}
+#evidence.ev-compact-page .ac-stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+#evidence.ev-compact-page .compact-growth{grid-template-columns:repeat(2,minmax(0,1fr));gap:0;background:var(--ev-bg);border:1px solid var(--ev-border);border-radius:14px;padding:5px 12px}
+#evidence.ev-compact-page .compact-growth .ev-card{background:none;border:0;box-shadow:none;border-radius:0;padding:9px;min-width:0}
+#evidence .compact-growth .ev-inset{padding:6px;margin-top:4px}
+#evidence .compact-references{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#evidence .compact-references .ev-card{padding:10px}
+#evidence [hidden]{display:none!important}
+#evidence .cert-toolbar{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+#evidence .compact-cert-filter{min-width:0;display:block}
+#evidence .compact-cert-filter summary,#evidence .cert-detail summary{cursor:pointer;color:var(--ev-accent);padding:8px 0;font-size:.85rem}
+#evidence .compact-cert-filter label{margin:6px 0}
+#evidence .cert-info{min-width:0}
+#evidence .cert-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+#evidence #ev-filters{display:block;width:100%;max-width:100%;min-width:0;padding:10px;border:1px solid var(--ev-border);border-radius:10px;background:var(--ev-chip);color:var(--ev-text);font:inherit}
+#evidence .activity-search-thumb{height:100px;object-fit:contain}
+#evidence #ev-results{grid-template-columns:repeat(3,minmax(0,1fr))}
+#evidence .library-pagination{margin-top:12px}
+@media(max-width:900px){#evidence.ev-compact-page .ac-stats,#evidence .cert-grid,#evidence #ev-results{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){
+main .content-section{width:92%;padding-block:20px}
+main .about-card,main .glass-card{padding:12px}
+main .content-section :is(h2,h3){overflow-wrap:anywhere}
+#evidence.ev-compact-page .ev-section{margin:22px 0}
+#evidence.ev-compact-page .ev-card{padding:10px}
+#evidence.ev-compact-page .ac-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#evidence.ev-compact-page .compact-growth{grid-template-columns:1fr;gap:0;padding:4px 10px}
+#evidence.ev-compact-page .compact-growth .ev-card+ .ev-card{border-top:1px solid var(--ev-border)}
+#evidence .compact-swipe{display:grid;grid-auto-flow:column;grid-auto-columns:78%;grid-template-columns:none;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+#evidence .compact-swipe>*{scroll-snap-align:start;min-width:0}
+#evidence .cert-toolbar,#evidence .cert-grid,#evidence #ev-results,#evidence .compact-references{grid-template-columns:minmax(0,1fr)}
+#evidence .cert-grid .cert-card{display:grid;grid-template-columns:minmax(70px,30%) minmax(0,1fr);gap:10px;align-items:start}
+#evidence .cert-grid .cert-card img{height:95px;width:100%;object-fit:contain}
+#evidence .cert-grid .cert-card h4{font-size:.94rem;line-height:1.35}
+#evidence .cert-grid .cert-card .cert-links{gap:6px;font-size:.8rem}
+#evidence .compact-references .ev-card{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 8px;align-items:center}
+#evidence .compact-references .ev-card :is(span,h4,p){grid-column:1;margin:0}
+#evidence .compact-references .ev-link{grid-column:2;grid-row:2 / span 2;font-size:.75rem}
+#evidence .activity-thumbs img{height:82px}
+#evidence .activity-pagination{margin-top:12px}
+}
+
+/* 14.6.4: page-specific compact surfaces and accessible disclosure panels. */
+#journey .sync-activity{background:var(--jy-bg);color:var(--jy-text);border:1px solid var(--jy-border);border-radius:16px;box-shadow:0 8px 24px #20103020;backdrop-filter:blur(8px);padding:14px;min-width:0}
+#journey .sync-activity p{color:var(--jy-muted);margin:4px 0;line-height:1.5;font-size:.9rem}
+#journey .sync-activity h4{margin:4px 0;font-size:1rem;line-height:1.35}
+#journey .sync-activity .ev-kicker,#journey .sync-activity a{color:var(--jy-accent);font-weight:600;font-size:.85rem}
+#journey .sync-activities{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+#journey .jy-section{margin:clamp(22px,3vw,40px) 0}
+#journey .jy-card,#career .qa-card,#career .career-panel,#skills .skill-card,#skills .sg-card,#skills .sr-stat,#skills .sr-panel,#projects .pj-card,#projects .pj-case{padding:clamp(12px,1.4vw,18px)}
+#journey .jy-grid,#journey .jy-roadmap,#career .qa-grid,#skills .sg-grid,#skills .sr-grid,#projects .pj-grid{gap:12px;margin-block:12px}
+#journey .jy-card p,#career .qa-card p,#career .career-panel p,#projects .pj-card p,#projects .pj-case p{line-height:1.5}
+#journey .jy-card h4{font-size:1.08rem}
+#journey .jy-icon,#projects .pj-icon{width:34px;height:34px}
+#journey .jy-icon svg,#projects .pj-icon svg{width:22px;height:22px}
+#journey .jy-roadmap li:after{display:none}
+#journey .jy-result{padding:10px;margin-top:8px}
+#journey .jy-timeline-row{padding-bottom:16px}
+#journey .jy-timeline-row:not(:last-child):before{bottom:-12px}
+.compact-disclosure{margin-top:8px;min-width:0}
+.compact-disclosure>summary{cursor:pointer;font-weight:600;font-size:.88rem;padding:9px 0;min-height:44px;line-height:1.5;display:list-item;list-style-position:inside}
+.compact-disclosure>summary:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+#journey .compact-disclosure>summary{color:var(--jy-accent)}
+#skills .compact-disclosure>summary{color:var(--skill-accent)}
+#career .compact-disclosure>summary{color:var(--career-accent)}
+#projects .compact-disclosure>summary{color:var(--pj-accent)}
+#journey .jy-reflection .compact-disclosure{margin:0}
+#journey .jy-reflection .compact-disclosure summary{font-size:1rem}
+#journey .jy-reflection li{padding:4px 0}
+#skills .sg-card{gap:6px}
+#skills .sg-card header h4{margin:4px 0}
+#skills .sr-stat strong{margin:6px 0 2px;font-size:1.6rem}
+#projects .pj-comparison header{min-height:0;padding-bottom:8px}
+#projects .pj-visual{min-height:76px}
+@media(max-width:1000px){#journey .sync-activities{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){
+#journey .jy-grid.jy-four,#skills .sr-summary{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#journey #academic-highlights .jy-card{padding:10px}
+#journey .jy-stat{font-size:1.2rem}
+#journey .jy-grid.jy-four .jy-card p{font-size:.85rem;line-height:1.4}
+#journey .sync-activities{grid-template-columns:1fr;gap:8px}
+#journey .sync-activity{padding:11px}
+#journey .jy-roadmap .jy-card{padding:11px}
+#journey .jy-card p,#career .qa-card p,#career .career-panel p,#projects .pj-card p,#projects .pj-case p{font-size:.94rem}
+#journey .jy-section{margin:22px 0}
+#journey .jy-grid,#journey .jy-roadmap,#career .qa-grid,#skills .sg-grid,#skills .sr-grid,#projects .pj-grid{gap:8px}
+#career .career-tabs button{gap:4px;padding:9px}
+#career .career-tabs .career-icon{width:30px;height:30px;padding:5px}
+#career .career-panel h4{margin-top:10px}
+#career .qa-heading{margin:18px 0 8px}
+#skills .sr-item{padding:8px;gap:5px}
+#skills .skill-refined{margin-top:24px}
+#skills .sr-heading{padding:12px}
+#skills .sr-stat{padding:9px}
+#projects .pj-selector button{display:grid;grid-template-columns:68px minmax(0,1fr);gap:4px 10px;align-items:center}
+#projects .pj-selector .pj-visual{grid-row:1 / span 3;min-height:74px;font-size:.58rem;letter-spacing:0}
+#projects .pj-selector .pj-visual svg{width:26px;height:26px}
+#projects .pj-selector button>span,#projects .pj-selector button>strong{grid-column:2}
+#projects .pj-selector button>span{font-size:.8rem}
+#projects .pj-section-title{margin:22px 0 10px}
+#projects .pj-block{padding:10px 0}
+}
+
+/* 14.6.5: standalone project blocks need a surface; nested blocks remain
+   dividers inside their existing case-study card to avoid redundant padding. */
+#projects > .pj-block {
+  background:var(--pj-bg);color:var(--pj-text);
+  border:1px solid var(--pj-border);border-radius:18px;
+  padding:clamp(12px,1.5vw,20px);margin:12px 0;
+  box-shadow:0 8px 24px #20103020;backdrop-filter:blur(8px);min-width:0;
+}
+#projects > .pj-block h4{color:var(--pj-text);margin:0 0 8px;line-height:1.35}
+#projects > .pj-block p{color:var(--pj-muted);margin:5px 0;line-height:1.5}
+#projects > .pj-block a{color:var(--pj-accent);display:inline-block;margin-top:6px;font-weight:600;overflow-wrap:anywhere}

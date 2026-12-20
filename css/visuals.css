@@ -1,0 +1,633 @@
+
+/* =========================================
+   DAYANG PORTFOLIO
+   IMMERSIVE VISUAL SYSTEM
+========================================= */
+
+
+/* ================= HERO WORLD ================= */
+
+.hero {
+    --parallax-y: 0px;
+}
+
+.hero-background {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: -1;
+}
+
+
+/* ================= WORLD LAYERS ================= */
+
+.world-layer {
+
+    position: absolute;
+    inset: -8%;
+
+    background-size: cover;
+    background-position: center right;
+    background-repeat: no-repeat;
+
+    transform:
+        translate3d(0, var(--parallax-y), 0);
+
+    transition: opacity 0.9s ease;
+
+    will-change: transform, opacity;
+}
+
+
+/* ================= DARK WORLD ================= */
+
+.dark-world {
+
+    background-color: #111126;
+
+    background-image:
+        url("../assets/images/backgrounds/dark-world.webp");
+
+    opacity: 1;
+}
+
+
+/* ================= LIGHT WORLD ================= */
+
+.light-world {
+
+    background-color: #FFF5F8;
+
+    background-image:
+        url("../assets/images/backgrounds/light-world.webp");
+
+    opacity: 0;
+}
+
+
+/* ================= THEME CROSSFADE ================= */
+
+html[data-theme="light"] .dark-world {
+    opacity: 0;
+}
+
+html[data-theme="light"] .light-world {
+    opacity: 1;
+}
+
+
+/* ================= OVERLAY ================= */
+
+.world-overlay {
+
+    position: absolute;
+    inset: 0;
+}
+
+
+/* Dark Mode Overlay */
+
+.world-overlay::before {
+
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(17, 17, 38, 0.97) 0%,
+        rgba(17, 17, 38, 0.88) 30%,
+        rgba(17, 17, 38, 0.45) 60%,
+        rgba(17, 17, 38, 0.08) 100%
+    );
+
+    opacity: 1;
+
+    transition: opacity 0.9s ease;
+}
+
+
+/* Light Mode Overlay */
+
+.world-overlay::after {
+
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(255, 245, 248, 0.98) 0%,
+        rgba(255, 245, 248, 0.90) 30%,
+        rgba(255, 245, 248, 0.45) 60%,
+        rgba(255, 245, 248, 0.05) 100%
+    );
+
+    opacity: 0;
+
+    transition: opacity 0.9s ease;
+}
+
+html[data-theme="light"] .world-overlay::before {
+    opacity: 0;
+}
+
+html[data-theme="light"] .world-overlay::after {
+    opacity: 1;
+}
+
+
+/* ================= AMBIENT LIGHT ================= */
+
+.hero-background .glow {
+    opacity: 0.12;
+}
+
+html[data-theme="light"] .hero-background .glow {
+    opacity: 0.18;
+}
+
+
+/* ================= HERO CONTENT ================= */
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+}
+
+html[data-theme="dark"] .hero h1 {
+
+    text-shadow:
+        0 4px 30px rgba(0, 0, 0, 0.25);
+}
+
+html[data-theme="dark"] .hero h1 span {
+    text-shadow: none;
+}
+
+html[data-theme="light"] .hero h1 {
+
+    text-shadow:
+        0 4px 20px rgba(255, 255, 255, 0.4);
+}
+
+html[data-theme="light"] .hero h1 span {
+    text-shadow: none;
+}
+
+
+/* ================= EXISTING 3D OBJECTS ================= */
+
+/* The landscape already contains a large portal. */
+
+.hero-visual .portal {
+    opacity: 0;
+}
+
+.hero-visual .cube {
+    opacity: 0.55;
+    scale: 0.65;
+}
+
+.hero-visual .orb {
+    opacity: 0.65;
+}
+
+html[data-theme="light"] .hero-visual .cube {
+    opacity: 0;
+}
+
+html[data-theme="light"] .hero-visual .orb {
+    opacity: 0.35;
+}
+
+.hero-visual .cube,
+.hero-visual .orb,
+.hero-visual .portal {
+    transition: opacity 0.7s ease;
+}
+
+
+/* ================= ENHANCED GLASSMORPHISM ================= */
+
+.glass-card {
+
+    position: relative;
+
+    padding: 28px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.12),
+        rgba(255, 255, 255, 0.03)
+    );
+
+    border: 1px solid var(--border);
+    border-radius: 24px;
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.15),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+
+    transition:
+        transform 0.35s ease,
+        background-color 0.5s ease,
+        box-shadow 0.35s ease;
+}
+
+.glass-card:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 15px 40px rgba(183, 123, 242, 0.18);
+}
+
+html[data-theme="light"] .glass-card {
+
+    background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.85),
+        rgba(255, 255, 255, 0.40)
+    );
+
+    border-color: rgba(151, 82, 126, 0.22);
+
+    box-shadow:
+        0 15px 40px rgba(175, 115, 155, 0.12);
+}
+
+
+/* ================= PARTICLES ================= */
+
+.particles {
+
+    position: absolute;
+    inset: 0;
+
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.particle {
+
+    position: absolute;
+
+    width: var(--size);
+    height: var(--size);
+
+    left: var(--left);
+    top: var(--top);
+
+    border-radius: 50%;
+
+    background: #D7B5FF;
+
+    box-shadow:
+        0 0 10px #B77BF2;
+
+    animation:
+        particleFloat var(--duration)
+        ease-in-out infinite;
+
+    animation-delay: var(--delay);
+}
+
+html[data-theme="light"] .particle {
+
+    background: #FFFFFF;
+
+    box-shadow:
+        0 0 8px #EC4785;
+}
+
+@keyframes particleFloat {
+
+    0%, 100% {
+
+        transform: translate3d(0, 0, 0);
+        opacity: 0.2;
+    }
+
+    50% {
+
+        transform: translate3d(15px, -35px, 0);
+        opacity: 0.85;
+    }
+}
+
+
+/* ================= SECTION TRANSITION ================= */
+
+.hero::after {
+
+    content: "";
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100px;
+
+    background: linear-gradient(
+        transparent,
+        var(--background)
+    );
+
+    pointer-events: none;
+    z-index: 1;
+}
+
+
+/* ================= SCROLL REVEAL ================= */
+
+.reveal-ready {
+
+    opacity: 0;
+
+    transform: translateY(30px);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal-ready.is-visible {
+
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px) {
+
+    .world-layer {
+
+        inset: 0;
+
+        background-position: 65% center;
+
+        transform: none;
+        will-change: auto;
+    }
+
+    .world-overlay::before {
+
+        background: linear-gradient(
+            180deg,
+            rgba(17, 17, 38, 0.96) 0%,
+            rgba(17, 17, 38, 0.86) 48%,
+            rgba(17, 17, 38, 0.20) 100%
+        );
+    }
+
+    .world-overlay::after {
+
+        background: linear-gradient(
+            180deg,
+            rgba(255, 245, 248, 0.98) 0%,
+            rgba(255, 245, 248, 0.88) 48%,
+            rgba(255, 245, 248, 0.20) 100%
+        );
+    }
+
+    .glass-card {
+        padding: 20px;
+    }
+
+    .hero-background .glow {
+        display: none;
+    }
+
+    .hero-visual .cube {
+        scale: 0.45;
+    }
+}
+
+
+/* ================= ACCESSIBILITY ================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .world-layer {
+        transform: none;
+        transition: none;
+        will-change: auto;
+    }
+
+    .particles {
+        display: none;
+    }
+
+    .reveal-ready {
+
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+    /* ================= REMOVE OLD VISUALS ================= */
+
+    .hero-visual {
+        display: none;
+    }
+
+    /* ================= DARK ENERGY PARTICLES ================= */
+
+    .particle {
+        background: #E9D5FF;
+
+        box-shadow:
+            0 0 6px #B77BF2,
+            0 0 12px #69C8FF;
+
+        animation:
+            energyFloat var(--duration)
+            ease-in-out infinite;
+    }
+
+    @keyframes energyFloat {
+
+        0%, 100% {
+            transform: translate(0, 0) scale(0.6);
+            opacity: 0.1;
+        }
+
+        50% {
+            transform: translate(20px, -50px) scale(1.2);
+            opacity: 0.9;
+        }
+    }
+
+
+    /* ================= LIGHT FAIRY DUST ================= */
+
+    html[data-theme="light"] .particle {
+
+        background: #FFF9DF;
+
+        box-shadow:
+            0 0 6px #FFFFFF,
+            0 0 12px #F7C5DC;
+    }
+
+
+    /* ================= SAKURA PETALS ================= */
+
+    .sakura-petal {
+
+        position: absolute;
+
+        top: -30px;
+        left: var(--left);
+
+        width: var(--size);
+        height: calc(var(--size) * 0.7);
+
+        background: linear-gradient(
+            135deg,
+            #FFF0F7,
+            #F7A6C9,
+            #E88CB7
+        );
+
+        border-radius: 85% 15% 75% 25%;
+
+        opacity: 0;
+
+        display: none;
+
+        animation:
+            sakuraFall var(--duration)
+            linear infinite;
+
+        animation-delay: var(--delay);
+
+        pointer-events: none;
+    }
+
+    html[data-theme="light"] .sakura-petal {
+        display: block;
+    }
+
+    @keyframes sakuraFall {
+
+        0% {
+            transform: translate3d(0, -30px, 0)
+                    rotate(0deg);
+            opacity: 0;
+        }
+
+        10% {
+            opacity: 0.85;
+        }
+
+        50% {
+            transform: translate3d(60px, 50vh, 0)
+                    rotate(180deg);
+        }
+
+        90% {
+            opacity: 0.7;
+        }
+
+        100% {
+            transform: translate3d(-40px, 115vh, 0)
+                    rotate(360deg);
+            opacity: 0;
+        }
+    }
+
+
+    /* ================= AMBIENT WORLD LIGHT ================= */
+
+    .hero-background::after {
+
+        content: "";
+
+        position: absolute;
+        inset: 0;
+
+        background: radial-gradient(
+            ellipse at 85% 45%,
+            rgba(183, 123, 242, 0.20),
+            transparent 45%
+        );
+
+        animation: ambientLight 7s ease-in-out infinite;
+
+        pointer-events: none;
+    }
+
+    html[data-theme="light"] .hero-background::after {
+
+        background: radial-gradient(
+            ellipse at 65% 15%,
+            rgba(255, 235, 180, 0.30),
+            transparent 55%
+        );
+    }
+
+    @keyframes ambientLight {
+
+        0%, 100% {
+            opacity: 0.3;
+        }
+
+        50% {
+            opacity: 1;
+        }
+    }
+
+
+    /* ================= MOBILE OPTIMIZATION ================= */
+
+    @media (max-width: 768px) {
+
+        .sakura-petal {
+            max-width: 10px;
+        }
+
+        .hero-background::after {
+            opacity: 0.4;
+        }
+    }
+
+
+    /* ================= REDUCED MOTION ================= */
+
+    @media (prefers-reduced-motion: reduce) {
+
+        .sakura-petal,
+        .particle {
+            display: none !important;
+        }
+
+        .hero-background::after {
+            animation: none;
+        }
+    }
+
+/* Disable old animations */
+
+.hero-visual,
+.portal,
+.cube,
+.orb,
+.dreamy-elements,
+.cloud,
+.sparkle,
+.floating-heart {
+    display: none !important;
+    animation: none !important;
+}

@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+
+<html data-theme="dark" lang="en">
+<head>
+<!-- Initialize theme before page renders -->
+<script>
+        try {
+            const savedTheme =
+                localStorage.getItem("dayang-theme");
+
+            const initialTheme =
+                savedTheme === "light" ? "light" : "dark";
+
+            document.documentElement.setAttribute(
+                "data-theme",
+                initialTheme
+            );
+
+        } catch (error) {
+            document.documentElement.setAttribute(
+                "data-theme",
+                "dark"
+            );
+        }
+    </script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Dayang Masliza | Aspiring Technology Professional" name="description"/>
+<title>DAYANG.</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- CSS -->
+<link href="css/style.css" rel="stylesheet"/>
+<link href="css/themes.css" rel="stylesheet"/>
+<link href="css/visuals.css" rel="stylesheet"/>
+<link href="css/effects.css" rel="stylesheet"/>
+<link href="css/about.css" rel="stylesheet"/>
+<link href="css/responsive.css" rel="stylesheet"/>
+<link href="css/ambient.css" rel="stylesheet"/>
+<link href="css/home.css" rel="stylesheet"/><link href="css/structure.css" rel="stylesheet"/><link href="css/footer.css" rel="stylesheet"/>
+<link href="css/career.css" rel="stylesheet"/>
+<link href="css/skills.css" rel="stylesheet"/>
+<link href="css/projects.css" rel="stylesheet"/>
+<link href="css/journey.css" rel="stylesheet"/>
+<link href="css/evidence.css" rel="stylesheet"/>
+<link rel="stylesheet" href="css/compact.css"/>
+</head>
+<body data-page="home">
+<!-- ================= NAVIGATION ================= -->
+<header class="header">
+<nav class="navbar">
+<a class="logo" href="#home">
+                DAYANG<span>.</span>
+</a>
+<ul class="nav-links" id="navLinks"><li><a aria-current="location" href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#career">Career</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#journey">Journey</a></li><li><a href="#evidence">Evidence</a></li><li><a href="#contact">Contact</a></li></ul>
+<div class="nav-actions">
+<button aria-label="Switch to light mode" aria-pressed="false" class="theme-toggle" id="themeToggle" title="Switch to light mode" type="button">
+<span aria-hidden="true" id="themeIcon">
+                        ☀
+                    </span>
+</button>
+<button aria-controls="navLinks" aria-expanded="false" aria-label="Toggle menu" class="menu-toggle" id="menuToggle">
+                    ☰
+                </button>
+</div>
+</nav>
+</header>
+<main>
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+<!-- Background effects -->
+<!-- IMMERSIVE BACKGROUND -->
+<div aria-hidden="true" class="hero-background">
+<!-- Theme Landscapes -->
+<div class="world-layer dark-world"><div class="scene-fx" data-scene="dark"></div></div>
+<div class="world-layer light-world"><div class="scene-fx" data-scene="light"></div></div>
+<!-- Readability Overlay -->
+<div class="world-overlay"></div>
+<!-- Ambient Lighting -->
+<div class="glow glow-purple"></div>
+<div class="glow glow-blue"></div>
+<div class="glow glow-gold"></div>
+<!-- Animated Particles -->
+<div class="particles" id="particles"></div>
+</div>
+<!-- Hero Content -->
+<div class="hero-content">
+<div class="hero-badge">
+        IMAGINE · CREATE · IMPROVE · INSPIRE
+    </div>
+<p class="hero-intro">
+        HELLO, I'M DAYANG MASLIZA.
+    </p>
+<h1>
+        Aspiring
+        <span>Technology</span>
+<span>Professional.</span>
+</h1>
+<h2>
+        Computer Science | Software Development
+    </h2>
+<p class="hero-description">
+        Passionate about software quality, meaningful
+        digital solutions, user-friendly experiences
+        and technical knowledge sharing.
+    </p>
+<div class="hero-tags">
+<span>Software Development</span>
+<span>Software QA</span>
+<span>UI/UX Design</span>
+<span>Technical Training</span>
+</div>
+<div class="hero-buttons">
+<a class="btn btn-primary" href="#projects">
+            Explore My Work ↗
+        </a>
+<a class="btn btn-secondary" href="#contact">
+            Get In Touch
+        </a>
+</div>
+</div>
+<!-- ================= 3D OBJECTS ================= -->
+<div aria-hidden="true" class="hero-visual">
+<div class="portal"></div>
+<div class="cube">
+<div class="face front"></div>
+<div class="face back"></div>
+<div class="face right"></div>
+<div class="face left"></div>
+<div class="face top"></div>
+<div class="face bottom"></div>
+</div>
+<div class="orb orb-one"></div>
+<div class="orb orb-two"></div>
+<div class="orb orb-three"></div>
+<!-- Dreamy Light Theme Elements -->
+<div class="dreamy-elements">
+<div class="cloud cloud-one"></div>
+<div class="cloud cloud-two"></div>
+<div class="cloud cloud-three"></div>
+<span class="sparkle sparkle-one">✦</span>
+<span class="sparkle sparkle-two">✧</span>
+<span class="sparkle sparkle-three">✦</span>
+<span class="sparkle sparkle-four">✧</span>
+<span class="floating-heart">♡</span>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<a class="scroll-indicator" href="#about">
+<span>SCROLL TO EXPLORE</span>
+<span>↓</span>
+</a>
+</section>
+<!-- ================= FUTURE SECTIONS ================= -->
+<div class="content-world">
+<div aria-hidden="true" class="ambient-scene"><div class="ambient-layer ambient-dark"><span class="ambient-particle ambient-star" style="--x:82.3%;--y:32.5%;--size:3.1px;--duration:2.1s;--delay:-0.0s;--drift:-73px"></span><span class="ambient-particle ambient-star" style="--x:30.5%;--y:71.3%;--size:2.9px;--duration:4.2s;--delay:-1.6s;--drift:39px"></span><span class="ambient-particle ambient-star" style="--x:45.7%;--y:57.8%;--size:1.7px;--duration:4.5s;--delay:-3.4s;--drift:-37px"></span><span class="ambient-particle ambient-star" style="--x:85.6%;--y:40.0%;--size:2.2px;--duration:4.3s;--delay:-3.9s;--drift:31px"></span><span class="ambient-particle ambient-star" style="--x:47.5%;--y:92.6%;--size:2.3px;--duration:2.9s;--delay:-1.4s;--drift:19px"></span><span class="ambient-particle ambient-star" style="--x:20.5%;--y:70.5%;--size:2.4px;--duration:3.1s;--delay:-0.1s;--drift:11px"></span><span class="ambient-particle ambient-star" style="--x:63.9%;--y:37.1%;--size:2.0px;--duration:3.6s;--delay:-2.4s;--drift:66px"></span><span class="ambient-particle ambient-star" style="--x:25.6%;--y:60.4%;--size:2.3px;--duration:3.8s;--delay:-3.3s;--drift:36px"></span><span class="ambient-particle ambient-star" style="--x:78.8%;--y:45.3%;--size:2.8px;--duration:4.7s;--delay:-0.3s;--drift:-64px"></span><span class="ambient-particle ambient-star" style="--x:10.4%;--y:38.4%;--size:3.0px;--duration:4.8s;--delay:-2.3s;--drift:-33px"></span><span class="ambient-particle ambient-star" style="--x:63.7%;--y:95.3%;--size:2.6px;--duration:4.4s;--delay:-0.2s;--drift:-81px"></span><span class="ambient-particle ambient-star" style="--x:79.1%;--y:51.3%;--size:2.2px;--duration:2.7s;--delay:-2.1s;--drift:-6px"></span><span class="ambient-particle ambient-star" style="--x:89.7%;--y:23.4%;--size:3.0px;--duration:3.4s;--delay:-2.1s;--drift:71px"></span><span class="ambient-particle ambient-star" style="--x:69.2%;--y:76.3%;--size:2.9px;--duration:4.1s;--delay:-0.2s;--drift:-13px"></span><span class="ambient-particle ambient-star" style="--x:26.4%;--y:3.3%;--size:2.7px;--duration:2.3s;--delay:-0.6s;--drift:-34px"></span><span class="ambient-particle ambient-star" style="--x:54.3%;--y:46.1%;--size:2.4px;--duration:3.7s;--delay:-3.3s;--drift:-80px"></span><span class="ambient-particle ambient-star" style="--x:8.2%;--y:94.9%;--size:3.3px;--duration:2.6s;--delay:-0.1s;--drift:-19px"></span><span class="ambient-particle ambient-star" style="--x:62.7%;--y:42.1%;--size:3.0px;--duration:3.2s;--delay:-2.7s;--drift:56px"></span><span class="ambient-particle ambient-star" style="--x:27.4%;--y:75.9%;--size:2.8px;--duration:4.5s;--delay:-2.2s;--drift:45px"></span><span class="ambient-particle ambient-star" style="--x:21.7%;--y:57.3%;--size:2.6px;--duration:3.2s;--delay:-2.4s;--drift:3px"></span><span class="ambient-particle ambient-star" style="--x:55.0%;--y:4.8%;--size:1.6px;--duration:4.4s;--delay:-0.3s;--drift:-24px"></span><span class="ambient-particle ambient-star" style="--x:26.2%;--y:18.3%;--size:2.5px;--duration:3.1s;--delay:-0.8s;--drift:-6px"></span><span class="ambient-particle ambient-star" style="--x:27.8%;--y:90.5%;--size:2.9px;--duration:2.2s;--delay:-1.9s;--drift:-53px"></span><span class="ambient-particle ambient-star" style="--x:31.4%;--y:69.7%;--size:2.0px;--duration:3.6s;--delay:-1.9s;--drift:-29px"></span><span class="ambient-particle ambient-star" style="--x:72.8%;--y:13.8%;--size:2.5px;--duration:2.5s;--delay:-2.5s;--drift:-28px"></span><span class="ambient-particle ambient-star" style="--x:13.3%;--y:87.3%;--size:2.9px;--duration:3.8s;--delay:-1.7s;--drift:86px"></span><span class="ambient-particle ambient-star" style="--x:34.3%;--y:73.3%;--size:2.5px;--duration:3.3s;--delay:-3.1s;--drift:-48px"></span><span class="ambient-particle ambient-star" style="--x:50.2%;--y:57.7%;--size:2.1px;--duration:3.6s;--delay:-3.3s;--drift:-71px"></span></div><div class="ambient-layer ambient-light"><span class="ambient-particle ambient-petal" style="--x:88.8%;--y:91.8%;--size:12.8px;--duration:10.9s;--delay:-5.3s;--drift:-51px"></span><span class="ambient-particle ambient-petal" style="--x:51.3%;--y:85.5%;--size:8.4px;--duration:12.0s;--delay:-2.1s;--drift:-56px"></span><span class="ambient-particle ambient-petal" style="--x:85.4%;--y:38.3%;--size:12.4px;--duration:14.2s;--delay:-4.1s;--drift:-18px"></span><span class="ambient-particle ambient-petal" style="--x:44.7%;--y:7.5%;--size:12.1px;--duration:10.1s;--delay:-6.2s;--drift:72px"></span><span class="ambient-particle ambient-petal" style="--x:80.2%;--y:53.5%;--size:10.3px;--duration:15.2s;--delay:-2.1s;--drift:5px"></span><span class="ambient-particle ambient-petal" style="--x:77.0%;--y:91.4%;--size:7.8px;--duration:11.5s;--delay:-5.9s;--drift:11px"></span><span class="ambient-particle ambient-petal" style="--x:40.6%;--y:66.6%;--size:12.1px;--duration:17.3s;--delay:-13.4s;--drift:90px"></span><span class="ambient-particle ambient-petal" style="--x:68.7%;--y:80.8%;--size:12.8px;--duration:18.7s;--delay:-2.9s;--drift:32px"></span><span class="ambient-particle ambient-petal" style="--x:2.5%;--y:47.6%;--size:8.8px;--duration:14.1s;--delay:-6.6s;--drift:-52px"></span><span class="ambient-particle ambient-petal" style="--x:60.4%;--y:42.7%;--size:10.6px;--duration:10.7s;--delay:-2.2s;--drift:2px"></span><span class="ambient-particle ambient-petal" style="--x:15.2%;--y:81.7%;--size:13.0px;--duration:12.6s;--delay:-1.0s;--drift:62px"></span><span class="ambient-particle ambient-petal" style="--x:73.7%;--y:86.5%;--size:8.8px;--duration:13.5s;--delay:-5.4s;--drift:3px"></span><span class="ambient-particle ambient-petal" style="--x:85.3%;--y:44.7%;--size:10.4px;--duration:12.2s;--delay:-0.2s;--drift:69px"></span><span class="ambient-particle ambient-petal" style="--x:44.6%;--y:48.0%;--size:7.2px;--duration:13.8s;--delay:-13.1s;--drift:37px"></span><span class="ambient-particle ambient-petal" style="--x:64.9%;--y:33.4%;--size:8.2px;--duration:13.6s;--delay:-5.5s;--drift:-28px"></span><span class="ambient-particle ambient-petal" style="--x:83.7%;--y:5.5%;--size:9.3px;--duration:13.0s;--delay:-3.5s;--drift:-45px"></span><span class="ambient-particle ambient-petal" style="--x:97.2%;--y:80.5%;--size:11.8px;--duration:17.2s;--delay:-6.9s;--drift:-72px"></span><span class="ambient-particle ambient-petal" style="--x:28.4%;--y:83.2%;--size:12.9px;--duration:15.2s;--delay:-9.8s;--drift:85px"></span></div></div>
+<section aria-labelledby="about-title" class="content-section overview-section about-inline" id="about">
+<div class="about-inline-layout">
+<figure class="about-inline-portrait"><div class="profile-frame"><img alt="Dayang Masliza in formal attire" height="1080" src="assets/images/profile/dayang-dark.webp" width="798"/><img alt="" aria-hidden="true" class="profile-light" height="1080" src="assets/images/profile/dayang-light.webp" width="798"/></div><figcaption>Computer Science Undergraduate<br/><span>Year 3 · Semester 5</span></figcaption></figure>
+<div class="about-inline-copy">
+<p class="about-kicker section-label">ABOUT ME · BEYOND THE CODE</p>
+<h2 id="about-title">Dayang Masliza</h2>
+<p class="about-inline-degree">Computer Science (Software Development)</p>
+<p class="about-inline-title">Aspiring Technology Professional</p>
+<p>I am a Computer Science undergraduate specializing in Software Development. I enjoy exploring how technology can solve practical problems and improve everyday experiences.</p>
+<p>My interests include software development, software quality, user experience design and technical knowledge sharing. Through my academic journey, I continue to develop my technical abilities and explore different career opportunities.</p>
+<p>My network security learning interests include secure communication, authentication, data protection and responsible software practices.</p>
+<div aria-label="Academic and career overview" class="about-inline-facts"><div><strong>3.64</strong><span>CGPA</span></div><div><strong>4</strong><span>Dean's List</span></div><div><strong>4</strong><span>Career Interests</span></div></div>
+<div aria-label="Technical interests" class="about-tags"><span>Web Development</span><span>Mobile Development</span><span>Software Testing</span><span>UI/UX Design</span></div>
+</div>
+</div>
+</section><section class="content-section overview-section" id="career"><p class="about-kicker section-label">CAREER</p><h2>What I Aspire to Become.</h2><p class="career-intro">Exploring career pathways that reflect my interests in technology, creativity, quality and knowledge sharing.</p><div class="career-preview-grid"><article class="glass-card career-preview-card"><svg aria-hidden="true" class="career-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"></path></svg><h3>Software Developer</h3><span class="career-tag">Build &amp; Innovate</span><p>Turning ideas into functional, reliable and meaningful digital solutions.</p></article><article class="glass-card career-preview-card"><svg aria-hidden="true" class="career-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"></path><path d="m9 12 2 2 4-4"></path></svg><h3>Software Quality Assurance Engineer</h3><span class="career-tag">Test &amp; Improve</span><p>Improving software quality through systematic testing and continuous improvement.</p></article><article class="glass-card career-preview-card"><svg aria-hidden="true" class="career-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="18" rx="3" width="18" x="3" y="3"></rect><path d="M3 9h18M9 9v12"></path></svg><h3>UI/UX Designer</h3><span class="career-tag">Design &amp; Experience</span><p>Creating intuitive, accessible and meaningful digital experiences.</p></article><article class="glass-card career-preview-card"><svg aria-hidden="true" class="career-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v6c4 3 8 3 12 0v-6m4-2v8"></path></svg><h3>Technical Trainer</h3><span class="career-tag">Teach &amp; Inspire</span><p>Making technical knowledge easier to understand through effective learning experiences.</p></article></div><a class="btn btn-secondary overview-more" href="career.html">Explore My Career Pathways →</a></section><section class="content-section overview-section" id="skills"><p class="about-kicker section-label">SKILLS</p><h2>Building My Capabilities.</h2><p>Developing the technical knowledge, practical abilities and professional competencies needed to grow in the technology industry.</p><div class="skill-preview-grid"><article class="skill-card"><svg aria-hidden="true" class="skill-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"></path></svg><h3>Software Development</h3><p>Building functional web and mobile applications.</p></article><article class="skill-card"><svg aria-hidden="true" class="skill-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24"><path d="M12 2 3 6v6c0 5 9 10 9 10s9-5 9-10V6z M8 12l3 3 5-6"></path></svg><h3>Software Quality</h3><p>Exploring testing, reliability and software improvement.</p></article><article class="skill-card"><svg aria-hidden="true" class="skill-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24"><rect height="18" rx="4" width="18" x="3" y="3"></rect><path d="M3 9h18M9 9v12"></path></svg><h3>Design &amp; User Experience</h3><p>Creating intuitive and user-focused interfaces.</p></article><article class="skill-card"><svg aria-hidden="true" class="skill-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24"><circle cx="9" cy="7" r="3"></circle><path d="M2 21v-3a7 7 0 0 1 14 0v3M16 4a3 3 0 0 1 0 6m2 4a5 5 0 0 1 4 5v2"></path></svg><h3>Professional Skills</h3><p>Developing communication, teamwork and analytical thinking through public speaking, Kor SISPA and hackathon participation.</p></article></div><a class="btn btn-secondary overview-more" href="skills.html">Explore My Skill Set →</a></section><section class="content-section overview-section" id="projects"><p class="about-kicker section-label">PROJECTS</p><h2>Turning Ideas into Solutions.</h2><p class="pj-intro">A collection of academic projects that reflect my curiosity, technical growth and interest in creating reliable digital solutions.</p><div class="pj-grid"><article class="pj-card pj-0"><div aria-hidden="true" class="pj-visual"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v6c4 3 8 3 12 0v-6"></path></svg><span>PROJECT 01</span></div><p class="pj-kicker">Education Technology</p><h3>EduTrack</h3><span class="pj-status">Completed</span><p>Student attendance and academic progress monitoring.</p><a class="pj-link" href="projects.html#project-1">View Case Study →</a></article><article class="pj-card pj-1"><div aria-hidden="true" class="pj-visual"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24"><rect height="16" rx="3" width="18" x="3" y="5"></rect><path d="M7 2v6m10-6v6M3 11h18m-13 5 3 3 5-5"></path></svg><span>PROJECT 02</span></div><p class="pj-kicker">Software Development · Group Project</p><h3>Online Tuition Booking Management System</h3><span class="pj-status">In Development</span><p>Tuition scheduling and tutor availability management.</p><a class="pj-link" href="projects.html#project-2">View Case Study →</a></article><article class="pj-card pj-2"><div aria-hidden="true" class="pj-visual"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24"><path d="M12 21 3 12C-3 4 8 0 12 7c4-7 15-3 9 5Z M3 12h5l2-4 4 8 2-4h5"></path></svg><span>PROJECT 03</span></div><p class="pj-kicker">Healthcare Technology · FYP</p><h3>DengueCare</h3><span class="pj-status">In Development</span><p>Preliminary symptom screening and long-term patient health monitoring.</p><a class="pj-link" href="projects.html#project-3">View Case Study →</a></article></div><a class="btn btn-secondary overview-more" href="projects.html">Explore All Projects →</a><p>EduTrack also has a separate web assignment. <a href="projects.html#edutrack-web">Explore EduTrack Web</a> · <a href="evidence.html#ev-technical">View project evidence</a></p></section><section class="content-section overview-section" id="journey"><p class="about-kicker section-label">JOURNEY</p><h2>My Journey Forward.</h2><article class="jy-card jy-intro"><p>From discovering my interest in technology during secondary school to pursuing a degree in Software Development, every stage of my education has shaped my knowledge, skills and career aspirations.</p></article><div class="jy-grid jy-preview"><article class="jy-card jy-milestone"><span class="jy-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M3 5h7l2 2 2-2h7v15h-7l-2 2-2-2H3z M12 7v15"></path></svg></span><span class="jy-kicker">2017–2021</span><h3>SPM</h3><p>The Beginning of My Interest in Technology</p></article><article class="jy-card jy-milestone"><span class="jy-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M3 5h7l2 2 2-2h7v15h-7l-2 2-2-2H3z M12 7v15"></path></svg></span><span class="jy-kicker">2022–2023</span><h3>STPM</h3><p>Developing Creativity and Analytical Thinking</p></article><article class="jy-card jy-milestone"><span class="jy-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5z M6 11v6q6 5 12 0v-6 M22 9v7"></path></svg></span><span class="jy-kicker">2024–2028 (Expected)</span><h3>Bachelor’s Degree</h3><p>Building My Future in Technology · CGPA 3.64 · Dean’s List (4 semesters)</p></article></div><a class="btn btn-secondary overview-more" href="journey.html">Explore My Journey →</a></section><section class="content-section overview-section" id="evidence"><p class="about-kicker section-label">EVIDENCE</p><h2>Evidence of Growth.</h2><div class="ev-card ev-intro"><p>A collection of my academic achievements, career research, technical work and personal experiences that reflect my continuous growth as a future technology professional.</p></div><div class="ev-grid"><article class="ev-card"><span class="ev-kicker">⌕</span><h4>Career Research</h4><p>Exploring professional pathways and industry expectations.</p></article><article class="ev-card"><span class="ev-kicker">☆</span><h4>Academic Achievements</h4><p>Recognising my academic progress and accomplishments.</p></article><article class="ev-card"><span class="ev-kicker">⌘</span><h4>Technical Evidence</h4><p>Documenting projects and practical learning.</p></article><article class="ev-card"><span class="ev-kicker">◇</span><h4>Activities &amp; Development</h4><p>Experiences beyond the classroom.</p></article></div><p class="sync-links"><a href="evidence.html#ev-video">Introduction video</a> · <a href="evidence.html#ev-certificates">26 learning records</a> · <a href="evidence.html#ev-activities">Activities &amp; involvement</a></p><a class="btn btn-secondary overview-more" href="evidence.html">Explore My Evidence →</a></section><section aria-labelledby="contact-title" class="content-section overview-section contact-cta" id="contact">
+<p class="about-kicker section-label">Contact</p>
+<h2 id="contact-title">Let's build something<br/><span>meaningful.</span></h2>
+<p class="contact-description">Open to internships, collaborations and conversations about software quality assurance, development and technology.</p>
+<div class="contact-actions"><a class="btn btn-primary" href="mailto:dayangmasliza9@gmail.com">Email me</a><a class="btn btn-secondary" href="https://www.linkedin.com/in/dayang-masliza-4579b143b/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+
+</section>
+<footer aria-label="Portfolio footer" class="portfolio-footer">
+<div class="footer-inner"><div class="footer-grid">
+<div class="footer-identity"><img alt="UniSZA university logo" class="footer-university-logo" height="267" loading="lazy" src="assets/images/branding/university-logo.webp" width="177"/><h2>Dayang Masliza</h2><p>Aspiring Technology Professional</p><p>Computer Science undergraduate specializing in Software Development.</p><p class="footer-tagline">Imagine. Create. Improve. Inspire.</p></div>
+<nav aria-label="Footer navigation"><h2>Navigation</h2><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#career">Career</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#journey">Journey</a></li><li><a href="#evidence">Evidence</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<div><h2>Career Interests</h2><ul><li>Software Development</li><li>Software Quality Assurance</li><li>UI/UX Design</li><li>Technical Training</li></ul></div>
+<div><h2>Connect</h2><ul><li><a href="https://www.linkedin.com/in/dayang-masliza-4579b143b/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></li><li><a href="https://github.com/dyangmslza" target="_blank" rel="noopener noreferrer">GitHub Repositories</a></li><li><a href="mailto:dayangmasliza9@gmail.com">Email Address</a></li><li><a href="#contact">Contact details</a></li></ul></div>
+</div><div class="footer-copyright">Copyright © <span id="copyright-year">2026</span> All rights reserved | Designed & Developed by Dayang Masliza</div><div aria-label="Professional contact links" class="footer-social"><a class="footer-social-item" href="https://github.com/dyangmslza" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M9 19c-4 1-4-2-6-2m12 4v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6-1.5 6-6.5A5 5 0 0 0 18.7 4a4.7 4.7 0 0 0-.1-3S17.5.7 15 2.5a13 13 0 0 0-6 0C6.5.7 5.4 1 5.4 1a4.7 4.7 0 0 0-.1 3A5 5 0 0 0 4 8c0 5 3 6.2 6 6.5a3.4 3.4 0 0 0-.9 2.6V21"></path></svg>GitHub</a><a class="footer-social-item" href="https://www.linkedin.com/in/dayang-masliza-4579b143b/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="18" rx="2" width="18" x="3" y="3"></rect><path d="M7 10v7m0-10v.1M11 17v-7m0 3a3 3 0 0 1 6 0v4"></path></svg>LinkedIn</a><a class="footer-social-item" href="mailto:dayangmasliza9@gmail.com"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="16" rx="2" width="20" x="2" y="4"></rect><path d="m2 6 10 7L22 6"></path></svg>Email</a></div></div>
+</footer></div><!-- content-world -->
+</main>
+<script defer="" src="js/theme.js"></script>
+<script defer="" src="js/animations.js"></script>
+<script defer="" src="js/main.js"></script>
+<script defer="" src="js/effects.js"></script>
+<script defer="" src="js/home.js"></script></body>
+</html>

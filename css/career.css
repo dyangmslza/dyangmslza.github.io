@@ -1,0 +1,82 @@
+/* Scoped career components: retain original ambient scene and theme. */
+#career{--career-ink:#F8F5FF;--career-copy:#E2DAF0;--career-accent:#D8B4FE;--career-surface:rgba(25,20,43,.94);--career-soft:rgba(167,139,250,.14);--career-edge:rgba(216,180,254,.35)}
+html[data-theme="light"] #career{--career-ink:#302238;--career-copy:#49354E;--career-accent:#A82564;--career-surface:rgba(255,248,253,.94);--career-soft:rgba(168,37,100,.08);--career-edge:rgba(168,37,100,.25)}
+#career .career-preview-grid,#career .career-detail-grid,#career .career-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#career .career-tabs[hidden],#career .career-panel[hidden]{display:none!important}
+#career .career-preview-card,#career .career-panel,#career .career-introduction,#career .career-tabs button{background:var(--career-surface);border:1px solid var(--career-edge);border-radius:18px;padding:clamp(16px,2.2vw,26px);color:var(--career-ink);min-width:0}
+#career .career-preview-card{transition:transform .25s ease,box-shadow .25s ease}
+#career .career-preview-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px var(--shadow)}
+#career .career-icon{width:42px;height:42px;padding:9px;box-sizing:border-box;border-radius:11px;background:var(--career-soft);color:var(--career-accent);flex-shrink:0}
+#career .career-preview-card h3{margin:10px 0 4px;font-size:1.15rem;color:var(--career-ink)}
+#career .career-tag,#career .career-tabs button span{color:var(--career-accent);font-weight:600;font-size:.88rem}
+#career .career-preview-card p,#career .career-panel p,#career .career-introduction p{color:var(--career-copy);line-height:1.65;margin:8px 0 0}
+#career .career-intro{color:var(--career-ink);font-weight:500;background:var(--career-surface);border-radius:10px;padding:10px 14px;width:fit-content;max-width:100%}
+#career .career-tabs{margin:18px 0;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+#career .career-tabs button{font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:15px;border:2px solid var(--career-edge)}
+#career .career-tabs button[aria-selected="true"]{border-color:var(--career-accent);box-shadow:inset 0 0 0 1px var(--career-accent)}
+#career .career-panel{margin:14px 0 24px}
+#career .career-panel-head{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+#career .career-panel h3,#career .career-panel h4{color:var(--career-ink);margin:0 0 8px}
+#career .career-panel h4{margin-top:18px}
+#career .career-detail-grid{gap:12px 28px;margin-top:12px}
+#career .career-panel ul{list-style:disc;padding-left:20px;color:var(--career-copy);line-height:1.65}
+#career .career-chips{display:flex;flex-wrap:wrap;gap:7px}
+#career .career-chips span{background:var(--career-soft);border:1px solid var(--career-edge);border-radius:20px;padding:5px 10px;font-size:.85rem;color:var(--career-ink)}
+#career .career-security,#career .career-progression{background:var(--career-soft);border-radius:12px;padding:14px;margin-top:16px}
+#career .career-security h4{margin-top:0}
+#career .career-source{font-size:.85rem;overflow-wrap:anywhere}
+#career .career-introduction{margin-top:16px}
+@media(max-width:900px){#career .career-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){#career .career-preview-grid,#career .career-detail-grid{grid-template-columns:1fr}#career .career-tabs button{padding:10px;font-size:.88rem}}
+@media(prefers-reduced-motion:reduce){#career .career-preview-card{transition:none}#career .career-preview-card:hover{transform:none}}
+
+/* STEP 9.3: scoped comparison, accessible horizontal scrolling. */
+#career .career-comparison{margin-top:32px;color:var(--career-ink)}
+#career .career-comparison h3{color:var(--career-ink)}
+#career .comparison-lead,#career .comparison-hint,#career .comparison-note{color:var(--career-copy);background:var(--career-surface);padding:10px 14px;border-radius:10px;margin:10px 0}
+#career .comparison-hint,#career .comparison-note{font-size:.85rem}
+#career .comparison-scroll{overflow-x:auto;max-width:100%;background:var(--career-surface);border:1px solid var(--career-edge);border-radius:16px;overscroll-behavior-x:contain}
+#career .comparison-scroll:focus-visible{outline:2px solid var(--career-accent);outline-offset:3px}
+#career .comparison-table{width:100%;min-width:850px;border-collapse:collapse;table-layout:fixed;color:var(--career-ink);font-size:.9rem;line-height:1.55}
+#career .comparison-table caption{text-align:left;padding:14px;font-weight:600;color:var(--career-ink)}
+#career .comparison-table th,#career .comparison-table td{padding:14px 12px;border:1px solid var(--career-edge);vertical-align:top;text-align:left;overflow-wrap:anywhere;color:var(--career-ink)}
+#career .comparison-table thead th{background:var(--career-soft);font-weight:700}
+#career .comparison-table th:first-child{width:17%}
+#career .comparison-table .qa-column{background:var(--career-soft);border-left:2px solid var(--career-accent);border-right:2px solid var(--career-accent)}
+#career .comparison-choice{display:block;color:var(--career-accent);font-size:.75rem;margin-top:6px}
+#career .comparison-analysis{background:var(--career-surface);border:1px solid var(--career-edge);border-radius:16px;padding:clamp(16px,2.5vw,28px);margin-top:20px}
+#career .comparison-analysis h4{color:var(--career-ink);margin:0 0 12px}
+#career .comparison-analysis p{color:var(--career-copy);line-height:1.7;margin:0 0 12px}
+#career .comparison-analysis .btn{margin-top:8px}
+
+/* STEP 9.4 — selected career, scoped to detail section */
+#career .qa-selected{scroll-margin-top:90px;color:var(--career-ink)}
+#career .qa-card,#career .qa-heading{background:var(--career-surface);border:1px solid var(--career-edge);border-radius:16px;padding:clamp(16px,2.2vw,26px);min-width:0;color:var(--career-ink);overflow-wrap:anywhere}
+#career .qa-card{margin:12px 0}
+#career .qa-card h3,#career .qa-card h4{color:var(--career-ink);margin:0 0 10px}
+#career .qa-card p{color:var(--career-copy);line-height:1.7;margin:8px 0}
+#career .qa-card a:not(.btn){color:var(--career-accent);text-decoration:underline}
+#career .qa-hero h3{font-size:clamp(1.8rem,4vw,3rem);margin:12px 0}
+#career .qa-heading{font-size:1.2rem;margin:28px 0 12px;padding:12px 16px;width:fit-content;max-width:100%}
+#career .qa-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0}
+#career .qa-grid .qa-card{margin:0}
+#career .qa-cia{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);align-items:center;gap:24px}
+#career .qa-cia svg{width:100%;max-width:400px;justify-self:center}
+#career .qa-cia h4:not(:first-child){margin-top:16px}
+#career .qa-note{font-size:.85rem}
+@media(max-width:650px){#career .qa-grid,#career .qa-cia{grid-template-columns:1fr}}
+
+/* STEP 9.5: Future prospects and references */
+#career .future-section,#career .career-references,#career .career-references li{scroll-margin-top:90px}
+#career .future-intro h3{font-size:clamp(1.7rem,3.5vw,2.6rem)}
+#career .future-head{display:flex;gap:16px;align-items:center;margin-bottom:14px}
+#career .future-head h4{font-size:1.35rem;margin:4px 0}
+#career .future-head .career-tag,#career .future-intro .career-tag{color:var(--career-accent)}
+#career .future-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+#career .future-grid>div{background:var(--career-soft);border:1px solid var(--career-edge);border-radius:12px;padding:14px;min-width:0}
+#career .future-grid h5{font-size:1rem;color:var(--career-ink);margin:0 0 6px}
+#career .future-cta{text-align:center}
+#career .career-references ul{list-style:none;padding:0;margin:16px 0 0}
+#career .career-references li{padding-left:1.5em;text-indent:-1.5em;margin:0 0 14px;color:var(--career-copy);line-height:1.65;overflow-wrap:anywhere}
+#career .career-references a:focus-visible,#career .future-card a:focus-visible{outline:2px solid var(--career-accent);outline-offset:3px}
+@media(max-width:650px){#career .future-grid{grid-template-columns:1fr}}

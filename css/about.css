@@ -1,0 +1,10 @@
+/* STEP 8: academic identity and About Me */
+.hero h1 {font-size:clamp(2.6rem,5.3vw,5.5rem); overflow-wrap:normal;}
+.about-kicker{color:var(--purple)!important;letter-spacing:.18em;font-size:.8rem;margin-bottom:12px;}
+.about-lead{margin-bottom:32px;line-height:1.6;}
+.about-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:start;}
+.about-card{min-width:0;padding:26px;border:1px solid var(--border);border-radius:24px;background:var(--glass);box-shadow:0 12px 36px var(--shadow);backdrop-filter:blur(12px);transition:background-color .5s,color .5s,border-color .5s;}
+.about-card h3{font-size:1.3rem;margin-bottom:14px;color:var(--text);}.about-card p{line-height:1.75;margin-bottom:10px;}.about-card h4{margin:0 0 10px;color:var(--text);font-weight:500;}
+.about-profile{grid-row:span 2;}.profile-frame{position:relative;max-width:340px;margin:0 auto 20px;border-radius:18px;overflow:hidden;border:2px solid var(--purple);box-shadow:0 0 24px var(--shadow);aspect-ratio:798/1080;}.profile-frame img{display:block;width:100%;height:100%;object-fit:cover;}.profile-frame .profile-light{position:absolute;inset:0;opacity:0;transition:opacity .5s ease;}html[data-theme="light"] .profile-light{opacity:1;}
+.education-list{padding-left:22px;color:var(--muted);line-height:1.8;}.about-tags{display:flex;flex-wrap:wrap;gap:8px;}.about-tags span{padding:7px 12px;border:1px solid var(--border);border-radius:30px;color:var(--text);font-size:.85rem;}.about-wide{grid-column:1/-1;}.skill-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:20px;}.about-quote{text-align:center;}.about-quote p{font-size:1.25rem;color:var(--purple);}
+@media(max-width:1200px){.hero h1{font-size:clamp(2.5rem,5.5vw,4.5rem);}}@media(max-width:768px){.about-grid,.skill-groups{grid-template-columns:1fr;}.about-profile{grid-row:auto;}.about-card{padding:20px;}.hero h1{font-size:clamp(2.3rem,8vw,4rem);}}@media(prefers-reduced-motion:reduce){.profile-frame .profile-light{transition:none;}}
